@@ -1,0 +1,11 @@
+version: 2
+updates:
+  # Actions are pinned to commit SHAs; this keeps the pins current.
+  - package-ecosystem: github-actions
+    directory: /
+    # PR titles become squash commit subjects, so they must pass the Conventional Commit title check.
+    commit-message:
+      prefix: chore
+      include: scope
+    schedule:
+      interval: weekly
